@@ -1,0 +1,50 @@
+name: ecommerce_user_app
+description: Flutter E-Commerce User App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Network & API
+  http: ^1.1.0
+  dio: ^5.3.3
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Image
+  cached_network_image: ^3.3.0
+
+  # UI Components
+  carousel_slider: ^5.1.2
+  smooth_page_indicator: ^1.1.0
+  flutter_rating_bar: ^4.0.1
+
+  # Icons
+  cupertino_icons: ^1.0.2
+
+  # Utils
+  intl: ^0.18.1
+  fluttertoast: ^8.2.4
+
+  # Google Sign In
+  google_sign_in: ^6.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.13.1" # এই প্যাকেজটি যোগ করুন
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/app_logo.png" # আপনার লোগোর পাথ
+  min_sdk_android: 21 # আপনার প্রোজেক্টের মিনিমাম এসডিকে অনুযায়ী দিবেন
